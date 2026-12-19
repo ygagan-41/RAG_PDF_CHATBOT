@@ -2,12 +2,6 @@
 
 A Retrieval-Augmented Generation (RAG) application that lets users upload PDF documents and ask questions about their contents. The chatbot retrieves relevant passages from the uploaded documents and uses them as context to generate answers, with source pages displayed alongside the response.
 
-## Application Interface
-
-The screenshot below shows the Streamlit interface, including PDF upload, document indexing, chat, and retrieved source passages.
-
-![RAG PDF Chatbot interface](assets/rag-pdf-chatbot-interface.webp)
-
 ## Features
 
 - Upload one or more PDF documents through the Streamlit interface.
